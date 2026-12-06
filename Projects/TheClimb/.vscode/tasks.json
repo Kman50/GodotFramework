@@ -1,0 +1,77 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Game",
+      "type": "process",
+      "command": "C:/Godot2D/bin/godot2d-debug.console.exe",
+      "args": [
+        "--path",
+        "${workspaceFolder}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true,
+        "focus": false
+      },
+      "runOptions": {
+        "instanceLimit": 1
+      }
+    },
+    {
+      "label": "Import resources",
+      "type": "process",
+      "command": "C:/Godot2D/bin/godot-tools.exe",
+      "args": [
+        "--headless",
+        "--path",
+        "${workspaceFolder}",
+        "--editor",
+        "--import"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": false
+      }
+    },
+    {
+      "label": "Start Language Server (manual fallback)",
+      "type": "process",
+      "command": "C:/Godot2D/bin/godot-tools.exe",
+      "args": [
+        "--headless",
+        "--editor",
+        "--path",
+        "${workspaceFolder}",
+        "--lsp-port",
+        "6008"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "focus": false
+      },
+      "runOptions": {
+        "instanceLimit": 1
+      }
+    }
+  ]
+}

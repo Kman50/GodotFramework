@@ -1,0 +1,7 @@
+/bin/
+/source/
+.godot/
+__pycache__/
+builds/
+*.exe
+*.dll

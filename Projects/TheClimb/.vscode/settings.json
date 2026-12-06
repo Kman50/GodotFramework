@@ -1,0 +1,22 @@
+{
+  "godotTools.editorPath.godot4": "C:/Godot2D/bin/godot-tools.exe",
+  "godotTools.lsp.headless": true,
+  "godotTools.lsp.serverHost": "127.0.0.1",
+  "godotTools.lsp.serverPort": 6008,
+  "godotTools.lsp.autoReconnect.enabled": true,
+  "[gdscript]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.parameterHints.enabled": true,
+    "editor.wordBasedSuggestions": "off",
+    "editor.quickSuggestionsDelay": 0,
+    "editor.autoClosingBrackets": "always",
+    "editor.autoClosingQuotes": "always",
+    "editor.autoClosingOvertype": "always",
+    "editor.suggest.snippetsPreventQuickSuggestions": false
+  }
+}

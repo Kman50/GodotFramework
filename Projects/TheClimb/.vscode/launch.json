@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug stripped runtime",
+      "type": "godot",
+      "request": "launch",
+      "project": "${workspaceFolder}",
+      "editor_path": "C:/Godot2D/bin/godot2d-debug.exe",
+      "scene": "main",
+      "address": "127.0.0.1",
+      "port": 6007
+    },
+    {
+      "name": "Attach to game",
+      "type": "godot",
+      "request": "attach",
+      "address": "127.0.0.1",
+      "port": 6007
+    }
+  ]
+}
